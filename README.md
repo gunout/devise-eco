@@ -156,7 +156,9 @@ MAD	Dirham marocain	0,0000140 MAD
 DZD	Dinar algérien	0,000202 DZD
 ZAR	Rand sud-africain	0,0000278 ZAR
 XAF	Franc CFA d'Afrique centrale	1 XAF
-🌍 Monnaies complétées par conversion croisée
+
+# 🌍 Monnaies complétées par conversion croisée
+
 Code	Monnaie	1 ECO ≈
 AMD	Dram arménien	0,000586 AMD
 AWG	Florin arubain	0,00000295 AWG
