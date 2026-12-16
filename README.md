@@ -145,7 +145,9 @@ CNY	Yuan chinois	0,0000102 CNY
 CHF	Franc suisse	0,00130 CHF
 CAD	Dollar canadien	0,00236 CAD
 AUD	Dollar australien	0,00252 AUD
-🌍 Monnaies africaines
+
+# 🌍 Monnaies africaines
+
 Code	Monnaie	1 ECO ≈
 NGN	Naira nigérian	2,04 NGN
 GHS	Cedi ghanéen	0,0000168 GHS
@@ -293,14 +295,17 @@ https://img.shields.io/badge/Th%C3%A8me-%F0%9F%87%AB%F0%9F%87%B7_Bleu_Blanc_Roug
 Bon tracking ! 💶🌍📈
 
 https://img.shields.io/badge/Voir_sur-GitHub-181717?style=for-the-badge&logo=github&logoColor=white
+
 https://img.shields.io/badge/Voir_la-D%C3%A9mo-000091?style=for-the-badge&logo=githubpages&logoColor=white
 
 <div align="center">
 🇫🇷 Gunout · 2026
 
 https://img.shields.io/badge/Made_in-France-000091?style=flat-square&labelColor=FFFFFF&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MDAgNjAwIj48cmVjdCB3aWR0aD0iOTAwIiBoZWlnaHQ9IjYwMCIgZmlsbD0iIzAwMjM5NSIvPjxyZWN0IHdpZHRoPSI5MDAiIGhlaWdodD0iNDAwIiB5PSIxMDAiIGZpbGw9IiNmZmYiLz48cmVjdCB3aWR0aD0iOTAwIiBoZWlnaHQ9IjIwMCIgeT0iNDAwIiBmaWxsPSIjZWQyOTM5Ii8+PC9zdmc+
+
 https://img.shields.io/badge/GitHub-gunout-181717?style=flat-square&logo=github&logoColor=white
+
 https://img.shields.io/badge/2026-E1000F?style=flat-square&labelColor=FFFFFF
 
 <sub>© 2026 <strong>Gunout</strong> — Tous droits réservés.</sub>
-</div> ```
+</div>
