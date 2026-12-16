@@ -282,17 +282,6 @@ SOFTWARE.
 
 # 🙏 Crédits
 
-https://img.shields.io/badge/Source-BCE_%C2%B7_Fed_%C2%B7_Bundesbank_%C2%B7_BAD-1D4ED8?style=flat-square
-https://img.shields.io/badge/Th%C3%A8me-%F0%9F%87%AB%F0%9F%87%B7_Bleu_Blanc_Rouge-000091?style=flat-square
-
-    
-    Données de marché : BCE, Réserve fédérale, Bundesbank, BAD, FMI, BMF Autriche, Banque nationale de Hongrie, banques centrales nationales
-
-    Thème visuel : bleu, blanc, rouge — en hommage à la France 🇫🇷
-
-    Inspiration : dashboard SPCX & Space ETF Tracker
-
-
 <div align="center">
 
 ### 🇫🇷 Gunout · 2026
