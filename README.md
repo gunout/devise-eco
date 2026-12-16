@@ -99,7 +99,7 @@ cd devise-eco
 open index.html        # macOS
 start index.html       # Windows
 xdg-open index.html    # Linux
-
+```
 🌐 Déploiement
 
 https://img.shields.io/badge/Statut-En_ligne-22c55e?style=for-the-badge
@@ -111,13 +111,13 @@ Netlify / Vercel	⚙️ Optionnel	Glisser-déposer le dossier
     💡 Pour redéployer : le projet étant un simple fichier statique, il suffit de glisser-déposer le dossier sur Netlify Drop ou de connecter le dépôt GitHub à Netlify/Vercel.
 
 🗂️ Structure du projet
-text
+```text
 
 .
 ├── index.html                      # Tableau de conversion (fichier unique)
 ├── README.md                       # Ce fichier
 └── LICENSE                         # Licence MIT
-
+```
 Le fichier index.html contient :
 
 https://img.shields.io/badge/HTML-Structure-E34F26?style=flat-square&logo=html5&logoColor=white
