@@ -100,17 +100,18 @@ open index.html        # macOS
 start index.html       # Windows
 xdg-open index.html    # Linux
 ```
-🌐 Déploiement
+# 🌐 Déploiement
 
 https://img.shields.io/badge/Statut-En_ligne-22c55e?style=for-the-badge
 https://img.shields.io/badge/URL-gunout.github.io%2Fdevise--eco-000091?style=for-the-badge
+
 Plateforme	Statut	URL
 GitHub Pages	✅ En ligne	gunout.github.io/devise-eco
 Netlify / Vercel	⚙️ Optionnel	Glisser-déposer le dossier
 
     💡 Pour redéployer : le projet étant un simple fichier statique, il suffit de glisser-déposer le dossier sur Netlify Drop ou de connecter le dépôt GitHub à Netlify/Vercel.
 
-🗂️ Structure du projet
+# 🗂️ Structure du projet
 ```text
 
 .
@@ -118,6 +119,7 @@ Netlify / Vercel	⚙️ Optionnel	Glisser-déposer le dossier
 ├── README.md                       # Ce fichier
 └── LICENSE                         # Licence MIT
 ```
+
 Le fichier index.html contient :
 
 https://img.shields.io/badge/HTML-Structure-E34F26?style=flat-square&logo=html5&logoColor=white
@@ -130,8 +132,10 @@ https://img.shields.io/badge/JS-Donn%C3%A9es_%2B_Filtre-F7DF1E?style=flat-square
 
     JavaScript : données, filtrage, compteur
 
-📊 Couverture — 150+ monnaies
-🌍 Principales monnaies mondiales
+# 📊 Couverture — 150+ monnaies
+
+# 🌍 Principales monnaies mondiales
+
 Code	Monnaie	1 ECO ≈
 EUR	Euro	1 EUR
 USD	Dollar américain	0,00166 USD
@@ -172,19 +176,22 @@ IRR	Rial iranien	3,27 IRR
 IQD	Dinar irakien	0,00249 IQD
 JOD	Dinar jordanien	0,00000200 JOD
 CUP	Peso cubain	0,00156 CUP
-🌍 Monnaies sans données disponibles
+
+# 🌍 Monnaies sans données disponibles
 
 KGS, KHR, KPW, KZT, LAK, LBP, LSL, MGA, MKD, MMK, MRU, MUR, MWK, NAD, NIO, NPR, OMR, PAB, PEN, PGK, PKR, PYG, QAR, RSD, SBD, SDG, SHP, SYP, SZL, TJS, TMT, TOP, TTD, TZS, UGX, UYU, UZS, VUV, WST, YER, ZMW, ZWL
+
 📐 Formule de conversion
-text
+```text
 
 1 ECO ≈ 1 XOF
 1 EUR = 655,957 XOF
 
 Si 1 EUR = X unité de devise cible :
     1 ECO ≈ X / 655,957
+```
 
-🎨 Personnalisation
+# 🎨 Personnalisation
 1. Modifier les taux de change
 
 Dans index.html, les données sont stockées dans le tableau HTML. Pour ajouter ou modifier une monnaie, éditez directement la ligne correspondante dans <tbody> :
@@ -220,7 +227,7 @@ function filterTable() {
   // ...
 }
 
-⚠️ Avertissement
+# ⚠️ Avertissement
 
     Ce projet est fourni à titre pédagogique et informatif uniquement.
 
@@ -228,7 +235,7 @@ function filterTable() {
 
     Ce tableau ne constitue en aucun cas un conseil en investissement. Consultez un professionnel agréé avant toute décision financière.
 
-🌐 Compatibilité
+# 🌐 Compatibilité
 Navigateur	Version minimale	Statut
 https://img.shields.io/badge/Chrome-80+-4285F4?style=flat-square&logo=googlechrome&logoColor=white	80+	https://img.shields.io/badge/-OK-22c55e?style=flat-square
 https://img.shields.io/badge/Firefox-78+-FF7139?style=flat-square&logo=firefoxbrowser&logoColor=white	78+	https://img.shields.io/badge/-OK-22c55e?style=flat-square
@@ -236,14 +243,15 @@ https://img.shields.io/badge/Edge-80+-0078D7?style=flat-square&logo=microsoftedg
 https://img.shields.io/badge/Safari-14+-000000?style=flat-square&logo=safari&logoColor=white	14+	https://img.shields.io/badge/-OK-22c55e?style=flat-square
 
 Aucune librairie externe n'est requise (pas de React, Vue, D3…). La page est 100 % autonome.
-📄 Licence
+
+# 📄 Licence
 
 https://img.shields.io/badge/License-MIT-000091?style=for-the-badge
 
 Ce projet est distribué sous licence MIT.
 
 Vous êtes libre de l'utiliser, le modifier et le redistribuer, y compris à des fins commerciales, à condition de conserver la mention de copyright.
-text
+```text
 
 MIT License
 
@@ -266,24 +274,27 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+```
 
-🙏 Crédits
+# 🙏 Crédits
 
 https://img.shields.io/badge/Source-BCE_%C2%B7_Fed_%C2%B7_Bundesbank_%C2%B7_BAD-1D4ED8?style=flat-square
 https://img.shields.io/badge/Th%C3%A8me-%F0%9F%87%AB%F0%9F%87%B7_Bleu_Blanc_Rouge-000091?style=flat-square
 
+    
     Données de marché : BCE, Réserve fédérale, Bundesbank, BAD, FMI, BMF Autriche, Banque nationale de Hongrie, banques centrales nationales
 
     Thème visuel : bleu, blanc, rouge — en hommage à la France 🇫🇷
 
     Inspiration : dashboard SPCX & Space ETF Tracker
 
-🌟 Aperçu
+# 🌟 Aperçu
 
 Bon tracking ! 💶🌍📈
 
 https://img.shields.io/badge/Voir_sur-GitHub-181717?style=for-the-badge&logo=github&logoColor=white
 https://img.shields.io/badge/Voir_la-D%C3%A9mo-000091?style=for-the-badge&logo=githubpages&logoColor=white
+
 <div align="center">
 🇫🇷 Gunout · 2026
 
